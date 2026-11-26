@@ -89,3 +89,4 @@ data/*.csv
 !data/v1.csv
 .DS_Store
 Thumbs.db
+Project_report
